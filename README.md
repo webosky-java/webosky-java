@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="banner.svg" alt="Webosky · Software Dev" width="100%">
-
 <br><br>
 
 <a href="https://discord.com/users/1354634068637257910">
