@@ -5,7 +5,7 @@
 <br><br>
 
 <a href="https://discord.com/users/1354634068637257910">
-  <img src="https://lanyard.kyrie25.dev/api/1354634068637257910?showBanner=animated&showDisplayName=true&hideActivity=whenNotUsed&waveColor=transparent&waveSpotifyColor=transparent&bg=0d1117&borderRadius=18px" alt="Mi perfil de Discord" width="480">
+  <img src="https://lanyard.kyrie25.dev/api/1354634068637257910?showBanner=animated&showDisplayName=true&idleMessage=%E2%80%8B&waveColor=transparent&waveSpotifyColor=transparent&bg=0d1117&borderRadius=18px" alt="Mi perfil de Discord" width="480">
 </a>
 
 <br><br>
