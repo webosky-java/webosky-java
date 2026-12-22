@@ -5,7 +5,7 @@
 <br><br>
 
 <a href="https://discord.com/users/1354634068637257910">
-  <img src="https://lanyard.kyrie25.dev/api/1354634068637257910?showBanner=animated&showDisplayName=true&idleMessage=%E2%80%8B&waveColor=transparent&waveSpotifyColor=transparent&bg=0d1117&borderRadius=18px" alt="Mi perfil de Discord" width="480">
+  <img src="https://lanyard.cnrad.dev/api/1354634068637257910?animated=false&animatedDecoration=false&showDisplayName=true&idleMessage=%E2%80%8B&bg=0d1117&borderRadius=18px" alt="Mi perfil de Discord" width="480">
 </a>
 
 <br><br>
@@ -18,7 +18,7 @@
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,electron,tauri,tailwind" alt="React, Node.js, Electron, Tauri, Tailwind CSS">
 
-### Herramientas que Utilizo
+### Herramientas Que Utilizo
 
 <img src="https://skillicons.dev/icons?i=idea,vscode,docker,git,github,gradle,mysql" alt="IntelliJ IDEA, VS Code, Docker, Git, GitHub, Gradle, MySQL">
 
@@ -39,3 +39,4 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=webosky-java&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b75ff&text_color=c9d1d9" alt="Lenguajes más usados" height="165">
 
 </div>
+
